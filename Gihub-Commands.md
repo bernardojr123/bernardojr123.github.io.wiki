@@ -1,6 +1,16 @@
+# Baisc Commands
+`$ git clone project_name.git`<br>
+`$ git push`<br>
+`$ git pull`<br>
+`$ git commit`<br>
+`$ git add filename`<br>
+`$ git status`<br>
+
 # User configuration
-Configuração de usuario e email<br>
+User name and email<br>
 `$ git config user.name "John Doe"`<br>
+Changes user name that appears on github commit<br>
 `$ git config user.email johndoe@example.com`<br>
-O comando funciona no projeto específico.<br>
-`--global` é usado para todos os projetos.
+Change user email that appears on github commit<br>
+### Options
+`--global` Applies to all projects.
